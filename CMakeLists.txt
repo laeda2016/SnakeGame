@@ -5,8 +5,8 @@ project(SnakeGame)
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_AUTOMOC ON) # Включаем автоматическую генерацию MOC для Qt
 
-find_package(Qt5 COMPONENTS Widgets REQUIRED)
+find_package(Qt6 COMPONENTS Widgets REQUIRED)
 
 add_executable(SnakeGame main.cpp Snake.cpp Snake.h)
 
-target_link_libraries(SnakeGame Qt5::Widgets)
+target_link_libraries(SnakeGame Qt6::Widgets)
